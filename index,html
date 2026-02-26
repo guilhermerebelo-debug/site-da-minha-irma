@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luiza Rebelo | Advocacia Previdenciária</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a2a66, #123a8c);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 30px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1ebe5d;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h2 {
+            color: #0a2a66;
+            margin-bottom: 20px;
+        }
+
+        .areas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #123a8c;
+        }
+
+        .sobre {
+            margin-top: 60px;
+        }
+
+        footer {
+            background: #0a2a66;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        .whatsapp-fixo {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            color: white;
+            padding: 15px 18px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .whatsapp-fixo:hover {
+            background: #1ebe5d;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Luiza Rebelo</h1>
+        <p>Advocacia Especializada em Direito Previdenciário</p>
+        <p>Atendimento em todo o Brasil</p>
+        <a href="https://wa.me/5548984311621" class="btn-whatsapp">
+            Fale pelo WhatsApp
+        </a>
+    </header>
+
+    <div class="container">
+
+        <h2>Áreas de Atuação</h2>
+
+        <div class="areas">
+            <div class="card">
+                <h3>Aposentadorias</h3>
+                <p>Planejamento e concessão de aposentadoria por idade, tempo de contribuição e especial.</p>
+            </div>
+
+            <div class="card">
+                <h3>Auxílio-doença</h3>
+                <p>Solicitação e revisão de benefícios por incapacidade temporária.</p>
+            </div>
+
+            <div class="card">
+                <h3>Pensão por Morte</h3>
+                <p>Garantia de direitos para dependentes e familiares.</p>
+            </div>
+
+            <div class="card">
+                <h3>Revisão de Benefícios</h3>
+                <p>Análise detalhada para verificar possibilidade de aumento do seu benefício.</p>
+            </div>
+        </div>
+
+        <div class="sobre">
+            <h2>Sobre o Escritório</h2>
+            <p>
+                Atuação focada exclusivamente em Direito Previdenciário, oferecendo atendimento 
+                humanizado, análise detalhada do caso e acompanhamento completo do processo.
+                Atendimento online para todo o Brasil.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Luiza Rebelo - Advocacia Previdenciária</p>
+        <p>WhatsApp: (48) 98431-1621</p>
+        <p>Email: contato@seudominio.com.br</p>
+    </footer>
+
+    <a href="https://wa.me/5548984311621" class="whatsapp-fixo">
+        WhatsApp
+    </a>
+
+</body>
+</html></html>
